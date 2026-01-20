@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body{
+  background-image: url('./assets/images.jfif');
+ 
+
+}
+.form{
+    /* background-color: rgba(2, 2, 2, 2); */
+    border-radius: 25px;
+    box-shadow: blue;
+}
